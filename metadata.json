@@ -1,0 +1,5 @@
+{
+  "name": "Gemini TaskMaster AI",
+  "description": "An intelligent task management and assignment application powered by Gemini. Users can create, assign, and track tasks with an automated scoring system. An integrated AI chatbot provides assistance, and Gemini helps generate task details to streamline workflow.",
+  "requestFramePermissions": []
+}
