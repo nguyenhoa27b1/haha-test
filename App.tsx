@@ -39,7 +39,7 @@ const LoginScreen: React.FC<{ onLogin: (credential: string) => void }> = ({ onLo
             if (window.google) {
                 window.google.accounts.id.initialize({
                     // Use a hardcoded public client ID to ensure functionality in non-Vite environments
-                    client_id: '98154138988-i99s1d2q1ftg283ilqf8ntcg281dt87d.apps.googleusercontent.com',
+                    client_id: '148328673757-5oln61majiadptiknn23pdtsraderg28.apps.googleusercontent.com',
                     callback: handleCredentialResponse,
                 });
                 window.google.accounts.id.renderButton(
